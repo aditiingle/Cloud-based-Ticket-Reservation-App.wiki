@@ -1,0 +1,1 @@
+The **functional** and **non-functional** requirements for the Cloud-based Ticket Reservation App.
