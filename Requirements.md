@@ -37,7 +37,7 @@ The **functional** and **non-functional** requirements for the Cloud-based Ticke
 
 ### 6. Confirmation Notifications
 
-- The system shall send booking confirmations via email or SMS.
+- The system shall send booking confirmations.
 - Confirmation shall include reservation ID and event details.
 
 ### 7. Administrator Functions
