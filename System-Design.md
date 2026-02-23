@@ -1,15 +1,15 @@
-## Layered Architecture design for the application
+## Layered Architecture design for the Springboot application 
 
 ```
-Client (Frontend / Postman)
+Client (Swagger for Frontend testing)
         ↓
-Controller Layer
+Controller Layer 
         ↓
 Service Layer
         ↓
 Repository Layer
         ↓
-NoSQL Database
+NoSQL Database (MongoDB)
 
 Model (Domain Entities)
 ↕ Used by Controller, Service, and Repository
