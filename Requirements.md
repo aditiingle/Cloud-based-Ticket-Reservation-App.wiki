@@ -1,7 +1,5 @@
 The **functional** and **non-functional** requirements for the Cloud-based Ticket Reservation App.
 
-# Requirements Finalization
-
 ## Functional Requirements
 
 ### 1. User Account Management
