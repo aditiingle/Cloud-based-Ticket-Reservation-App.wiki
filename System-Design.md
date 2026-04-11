@@ -30,6 +30,7 @@ Model (Domain Entities)
 
 
 
+#Interaction Diagrams
 
 ## Admin Flow Sequence Diagrams:
 
